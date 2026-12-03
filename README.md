@@ -12,9 +12,9 @@ Project page: <https://diego-augusto.github.io/cv-matcher/>
 
 ## Installation
 
-1. Open `chrome://extensions`.
-2. Turn on **Developer mode**.
-3. Click **Load unpacked** and select the `src` folder.
+Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/ahkjadhnmjfldehjkpighoaagkjbonbb).
+
+To run it from source instead: open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and select the `src` folder.
 
 ## Setup
 
